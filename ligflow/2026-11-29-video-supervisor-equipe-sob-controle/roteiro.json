@@ -1,0 +1,69 @@
+{
+  "tema": "ligflow",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "duracao": 3,
+      "linhas": ["Supervisor,", "você sabe o que"],
+      "destaque": "sua equipe fez hoje?"
+    },
+    {
+      "tipo": "lista",
+      "duracao": 7,
+      "estilo": "vermelho",
+      "titulo": "Relatório da equipe",
+      "etiqueta": "Chamadas · minutos · custos",
+      "itens": [
+        {"nome": "Consultor 01", "info": "chamadas, minutos e custos", "barra": "vermelho", "status": [{"texto": "No relatório", "cor": "verde"}]},
+        {"nome": "Consultor 02", "info": "chamadas, minutos e custos", "barra": "amarelo", "status": [{"texto": "No relatório", "cor": "verde"}]},
+        {"nome": "Consultor 03", "info": "chamadas, minutos e custos", "barra": "laranja", "status": [{"texto": "No relatório", "cor": "verde"}]},
+        {"nome": "Consultor 04", "info": "chamadas, minutos e custos", "barra": "vermelho", "status": [{"texto": "No relatório", "cor": "verde"}]}
+      ],
+      "nota": "Por consultor, sem planilha",
+      "nota_em": 4.8
+    },
+    {
+      "tipo": "numero",
+      "duracao": 3.5,
+      "antes": "Cada consultor com até",
+      "de": 1,
+      "ate": 10,
+      "contagem": 1.6,
+      "legenda": "chamadas simultâneas"
+    },
+    {
+      "tipo": "lista",
+      "duracao": 6,
+      "ponto": true,
+      "titulo": "Lista de bloqueio",
+      "subtitulo": "pediu pra não ligar? ninguém liga",
+      "itens": [
+        {"nome": "Lead 21", "info": "na lista do dia", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 22", "info": "pediu para não receber ligação", "barra": "vermelho", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}, {"texto": "Bloqueado", "cor": "vermelho", "em": 2.2}], "apagar_em": 3.4},
+        {"nome": "Lead 23", "info": "na lista do dia", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}]}
+      ],
+      "nota": "Vale para a equipe toda",
+      "nota_em": 4.0
+    },
+    {
+      "tipo": "agenda",
+      "duracao": 5,
+      "titulo": "Nada se perde",
+      "dia_semana": "SEG",
+      "dia": "30",
+      "evento": "Retorno agendado",
+      "detalhe": "Google Agenda",
+      "confirmacao": "Sincronizado com o calendário",
+      "gravacao": "Ligação gravada e transcrita",
+      "nota": "Reveja o que foi combinado"
+    },
+    {
+      "tipo": "final",
+      "duracao": 4,
+      "linhas": ["Equipe no relatório.", "Ligações gravadas.", "Tudo sob controle."],
+      "ultima_destaque": true,
+      "cta": "Chama no direct",
+      "assinatura": "@lig.flow"
+    }
+  ]
+}
