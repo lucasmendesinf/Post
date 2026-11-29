@@ -52,3 +52,4 @@
 - [ ] Calutec: como nasce um site (briefing → layout → no ar)
 - [x] LigFlow: um dia de prospecção com o Radar de Leads (vídeo Reels + stories, 22/11)
 - [ ] Calutec: pedidos e delivery num só lugar
+- [x] LigFlow: para o supervisor, a equipe sob controle (relatório por consultor, até 10 simultâneas, lista de bloqueio, gravação e retornos) (vídeo Reels + stories, 29/11)
