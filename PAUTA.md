@@ -26,6 +26,7 @@
 ### Segunda volta (ângulos novos, sem repetir texto)
 
 - [x] Celular x LigFlow, ângulo novo: "Troque a fila pelo fluxo" (um lead por vez x até 10 ao mesmo tempo + próximo lote) (carrossel, 28/11)
+- [x] Radar de Leads, ângulo novo: "Escolha o bairro. A lista vem pronta." (prospecção por território) (post único, 30/11) — "Pare de discar um por um" ficou para depois por ser muito parecido com o carrossel de 28/11
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
