@@ -28,6 +28,7 @@
 - [x] Celular x LigFlow, ângulo novo: "Troque a fila pelo fluxo" (um lead por vez x até 10 ao mesmo tempo + próximo lote) (carrossel, 28/11)
 - [x] Radar de Leads, ângulo novo: "Escolha o bairro. A lista vem pronta." (prospecção por território) (post único, 30/11) — "Pare de discar um por um" ficou para depois por ser muito parecido com o carrossel de 28/11
 - [x] Caixa postal, ângulo novo: "Gravação não compra." (correio de voz no celular x triagem gravação/gente + duas vozes + gravação e transcrição) (carrossel, 01/12)
+- [x] Retorno agendado, ângulo novo: "A semana que vem chegou." (folha de calendário + agenda da semana no Google Agenda) (post único, 02/12) — "O dia do consultor", "4 passos" e "Gravação" ficaram para depois por estarem próximos dos posts de 27/11, 28/11 e 01/12
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
