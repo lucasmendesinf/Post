@@ -1,0 +1,37 @@
+<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><style>body{margin:0;background:#000}*{box-sizing:border-box}
+.balao{position:absolute;background:#1D1D1D;border:2px solid #343434;border-radius:28px 28px 28px 6px;padding:22px 30px;font-size:34px;font-weight:700;color:#B7B7B7}
+.anel{position:absolute;top:-26px;width:26px;height:56px;border-radius:14px;background:#343434;border:4px solid #000}
+.item{display:flex;align-items:center;gap:16px;background:#1D1D1D;border:2px solid #343434;border-radius:16px;padding:14px 22px}
+.item i{width:10px;align-self:stretch;border-radius:6px;background:#EE3124;flex:none}
+.item small{display:block;font-size:19px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:#B7B7B7}
+.item b{display:block;font-size:30px;font-weight:800;line-height:1.15}
+</style></head><body>
+<div style="width:1080px;height:1350px;background:#000;color:#F7F7F7;font-family:Saira,Arial,sans-serif;position:relative;overflow:hidden">
+<!-- topo -->
+<div style="position:absolute;left:80px;top:56px;right:80px;display:flex;justify-content:space-between;align-items:center">
+<img src="{{LOGO}}" style="width:150px;height:112px;object-fit:contain">
+<span style="font-size:22px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#EE3124;border:3px solid #EE3124;padding:8px 18px;border-radius:40px">Retornos</span></div>
+<!-- fala do cliente -->
+<div class="balao" style="left:80px;top:210px">“Me liga semana que vem.”</div>
+<!-- titulo -->
+<div style="position:absolute;left:80px;top:330px;width:560px;font-size:96px;font-weight:900;font-style:italic;line-height:.9;letter-spacing:-3px;text-transform:uppercase">A semana<br>que vem<br><span style="color:#EE3124">chegou.</span></div>
+<!-- folha de calendario inclinada -->
+<div style="position:absolute;left:650px;top:300px;width:330px;height:350px;transform:rotate(6deg);background:#F7F7F7;border-radius:26px;box-shadow:0 30px 60px rgba(238,49,36,.25)">
+  <div class="anel" style="left:80px"></div><div class="anel" style="left:224px"></div>
+  <div style="height:110px;background:#EE3124;border-radius:26px 26px 0 0;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900;font-style:italic;letter-spacing:2px;text-transform:uppercase;color:#000">Terça</div>
+  <div style="text-align:center;color:#000;font-size:150px;font-weight:900;font-style:italic;line-height:1.1;letter-spacing:-6px">14h</div>
+  <div style="text-align:center;font-size:24px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#EE3124">Retornar Lead 07</div>
+</div>
+<!-- agenda -->
+<div style="position:absolute;left:80px;top:715px;width:920px;display:flex;flex-direction:column;gap:12px">
+  <div style="font-size:22px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#FFCF22">No seu Google Agenda</div>
+  <div class="item"><i></i><div><small>Terça · 14h</small><b>Retorno: Lead 07 · “semana que vem”</b></div></div>
+  <div class="item"><i style="background:#FF8A00"></i><div><small>Quarta · 10h</small><b>Reunião: Cliente Exemplo</b></div></div>
+  <div class="item"><i style="background:#B7B7B7"></i><div><small>Quinta · 16h</small><b>Retorno: Lead 12 · “depois do almoço”</b></div></div>
+</div>
+<p style="position:absolute;left:80px;right:80px;top:1095px;margin:0;font-size:28px;font-weight:600;line-height:1.3;color:#B7B7B7">Agendou durante a ligação, foi para o Google Agenda. O retorno não depende da sua memória.</p>
+<!-- rodape -->
+<div style="position:absolute;left:80px;right:80px;bottom:50px;display:flex;justify-content:space-between;align-items:center;border-top:2px solid #343434;padding-top:22px">
+<span style="font-size:30px;font-weight:800;font-style:italic;text-transform:uppercase;color:#FFCF22">Chama no direct →</span>
+<span style="font-size:28px;font-weight:700">@lig.flow</span></div>
+</div></body></html>
