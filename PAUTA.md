@@ -29,6 +29,7 @@
 - [x] Radar de Leads, ângulo novo: "Escolha o bairro. A lista vem pronta." (prospecção por território) (post único, 30/11) — "Pare de discar um por um" ficou para depois por ser muito parecido com o carrossel de 28/11
 - [x] Caixa postal, ângulo novo: "Gravação não compra." (correio de voz no celular x triagem gravação/gente + duas vozes + gravação e transcrição) (carrossel, 01/12)
 - [x] Retorno agendado, ângulo novo: "A semana que vem chegou." (folha de calendário + agenda da semana no Google Agenda) (post único, 02/12) — "O dia do consultor", "4 passos" e "Gravação" ficaram para depois por estarem próximos dos posts de 27/11, 28/11 e 01/12
+- [x] Lista de bloqueio, ângulo novo: "Anotou no caderno? Alguém vai ligar de novo." (anotação solta x lista de bloqueio no sistema + lista nova sem o bloqueado) (carrossel, 03/12) — "Para o supervisor" pulado por ser o tema do vídeo de 29/11
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
