@@ -30,6 +30,7 @@
 - [x] Caixa postal, ângulo novo: "Gravação não compra." (correio de voz no celular x triagem gravação/gente + duas vozes + gravação e transcrição) (carrossel, 01/12)
 - [x] Retorno agendado, ângulo novo: "A semana que vem chegou." (folha de calendário + agenda da semana no Google Agenda) (post único, 02/12) — "O dia do consultor", "4 passos" e "Gravação" ficaram para depois por estarem próximos dos posts de 27/11, 28/11 e 01/12
 - [x] Lista de bloqueio, ângulo novo: "Anotou no caderno? Alguém vai ligar de novo." (anotação solta x lista de bloqueio no sistema + lista nova sem o bloqueado) (carrossel, 03/12) — "Para o supervisor" pulado por ser o tema do vídeo de 29/11
+- [x] Mitos da prospecção, ângulo novo: "Ninguém atende? Alguém atende." (frase ouvida + resposta gigante + 10 linhas com só uma "Atendeu") (post único, 04/12) — "Pare de discar um por um", "O dia do consultor", "4 passos", "Gravação" e "Para o supervisor" ainda ficaram para depois por estarem próximos dos posts de 27/11 a 01/12
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
