@@ -31,6 +31,7 @@
 - [x] Retorno agendado, ângulo novo: "A semana que vem chegou." (folha de calendário + agenda da semana no Google Agenda) (post único, 02/12) — "O dia do consultor", "4 passos" e "Gravação" ficaram para depois por estarem próximos dos posts de 27/11, 28/11 e 01/12
 - [x] Lista de bloqueio, ângulo novo: "Anotou no caderno? Alguém vai ligar de novo." (anotação solta x lista de bloqueio no sistema + lista nova sem o bloqueado) (carrossel, 03/12) — "Para o supervisor" pulado por ser o tema do vídeo de 29/11
 - [x] Mitos da prospecção, ângulo novo: "Ninguém atende? Alguém atende." (frase ouvida + resposta gigante + 10 linhas com só uma "Atendeu") (post único, 04/12) — "Pare de discar um por um", "O dia do consultor", "4 passos", "Gravação" e "Para o supervisor" ainda ficaram para depois por estarem próximos dos posts de 27/11 a 01/12
+- [x] O dia do consultor, ângulo novo: "Onde foi parar a sua manhã?" (relógio 9h→12h + manhã no celular x manhã no LigFlow hora a hora + divida o trabalho + resumo do dia) (carrossel, 05/12) — "Pare de discar um por um" e "4 passos" ficaram para depois por estarem próximos do carrossel de 28/11; "Gravação" por estar próximo de 01/12; "Para o supervisor" por ser o vídeo de 29/11
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
