@@ -21,6 +21,9 @@ as regras e a pauta mandam; este arquivo só descreve o passo a passo técnico.
 - **Layout (variação obrigatória):** ler a coluna "Modelo" do `HISTORICO.md`. Não usar o layout do post anterior
   do mesmo assunto nem nenhum dos últimos 3 daquele assunto. Preferir criar um layout novo (ver "Variação das artes"
   em `REGRAS.md`); se criar, salvar em `kit/modelos/<assunto>/<nome>.html` com textos de exemplo.
+- **Fundo da semana:** ver "Fundo da semana" em `REGRAS.md` (semana de 07/12/2026 branca; semanas inteiras desde 07/12/2026: par = branco,
+  ímpar = preto). Semana branca: partir de `kit/modelos/ligflow/claro/` (ou adaptar um modelo escuro para o fundo branco) e usar
+  `{{LOGO_CLARO}}`; no vídeo, `"fundo": "claro"` no `roteiro.json`. Registrar a cor na coluna "Modelo" do `HISTORICO.md` (ex.: "claro · funil").
 - **Horário:** `getBestTimeToPostByNetwork` (Metricool, instagram, marca 7780320, hoje) → maior valor entre 10h e 20h
   com pelo menos 2h de antecedência; se não houver, 19h.
 

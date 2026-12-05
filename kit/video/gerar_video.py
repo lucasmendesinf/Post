@@ -25,7 +25,8 @@ KIT = VIDEO_DIR.parent
 FPS = 30
 CHROME_CANDIDATOS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"]
 TEMAS = {
-    "ligflow": {"cor": "#EE3124", "logo": KIT / "logo-ligflow-transparente.png"},
+    "ligflow": {"cor": "#EE3124", "logo": KIT / "logo-ligflow-transparente.png",
+                "logo_claro": KIT / "logo-ligflow-fundo-claro.png"},
     "calutec": {"cor": "#FD5002", "logo": KIT / "logo-calutec-transparente.png"},
 }
 
@@ -52,6 +53,8 @@ def main() -> None:
     tema = TEMAS[roteiro.get("tema", "ligflow")]
     roteiro["cor"] = tema["cor"]
     roteiro["logo"] = f"file://{tema['logo']}"
+    if roteiro.get("fundo") == "claro" and tema.get("logo_claro"):
+        roteiro["logo"] = f"file://{tema['logo_claro']}"
     total = sum(c["duracao"] for c in roteiro["cenas"])
     if not 10 <= total <= 60:
         sys.exit(f"Duracao total {total}s fora do intervalo 10-60s")

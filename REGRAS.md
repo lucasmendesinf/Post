@@ -23,6 +23,22 @@
 
 ## Visual (não mudar sem combinar)
 
+### Fundo da semana: branco e preto alternados (LigFlow)
+
+- Uma semana as artes e o vídeo saem com **fundo branco**, na semana seguinte com **fundo preto**, e assim por diante.
+  A semana vai de segunda a domingo; o vídeo de domingo segue a cor da semana dele.
+- Referência: a semana de **07/12/2026 a 13/12/2026 é branca**. Para saber a cor de um dia: conte quantas semanas inteiras
+  se passaram desde segunda 07/12/2026 (dias ÷ 7, arredondando para baixo). Número **par = branco**, **ímpar = preto**.
+  Ex.: 14/12 a 20/12 preto, 21/12 a 27/12 branco.
+- **Semana branca:** fundo `#FFFFFF`, títulos em preto `#111111`, a mesma paleta de destaque (vermelho `#EE3124`, amarelo `#FFCF22`, laranja `#FF8A00`).
+  Cartões brancos com borda `#ECECEC` e sombra leve, painéis cinza-claro `#F5F5F5`, blocos grandes de cor (círculo vermelho cortado,
+  faixa vermelha lateral), traço amarelo inclinado sob o título, pílulas pretas/vermelhas no rodapé.
+  Logo para fundo claro: `{{LOGO_CLARO}}` (`kit/logo-ligflow-fundo-claro.png`, com o "LIG" escuro). Nunca usar `{{LOGO}}` nem
+  `{{LOGO_TRANSPARENTE}}` em fundo branco (o "LIG" some).
+  Exemplos aprovados: `kit/modelos/ligflow/claro/exemplo/`. Modelos claros novos vão em `kit/modelos/ligflow/claro/`.
+- **Semana preta:** o visual de sempre (abaixo), com os modelos de `kit/modelos/ligflow/` e `kit/modelos/ligflow/carrossel/`.
+- A regra de variação de layout continua valendo nas duas cores.
+
 ### LigFlow (segunda a sábado)
 - Assinatura nas artes e vídeos: **@lig.flow**.
 - Modelos de post único em `kit/modelos/ligflow/` (`painel`, `celular`, `manchete`, `notificacoes`) e carrossel em `kit/modelos/ligflow/carrossel/1.html` a `6.html`.
@@ -38,6 +54,7 @@
 ### Vídeo (domingo)
 - Gerador: `kit/video/` (cenas animadas no estilo do vídeo de referência de 31/10). 1080×1920, 30 fps, 20 a 35 segundos.
 - Tema `ligflow` (vermelho) enquanto a Calutec estiver pausada.
+- Na semana branca, o roteiro leva `"fundo": "claro"` (fundo branco, cartões claros e logo com "LIG" escuro). Na semana preta, sem esse campo.
 - Sempre termina com a cena final: logo + 2 ou 3 frases curtas + "Chama no direct" + @lig.flow.
 - **Música:** a faixa do vídeo de referência (`kit/video/musica.m4a`) vai embutida em todo vídeo gerado,
   então sai igual no Reels e nos stories. Nunca publicar vídeo sem áudio. Para trocar a música, substitua esse arquivo.
