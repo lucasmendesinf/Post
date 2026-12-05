@@ -5,7 +5,8 @@ Uso:
 
 Renderiza cada arquivo .html da pasta (em ordem alfabetica) para um .png
 de mesmo nome. Os HTML seguem os modelos de kit/modelos/ e usam os
-marcadores {{LOGO}} / {{LOGO_TRANSPARENTE}} (LigFlow) e
+marcadores {{LOGO}} / {{LOGO_TRANSPARENTE}} / {{LOGO_CLARO}} (LigFlow;
+{{LOGO_CLARO}} e a logo com "LIG" escuro, para fundo branco) e
 {{LOGO_CALUTEC}} / {{LOGO_CALUTEC_TRANSPARENTE}} no lugar do caminho
 das logos. A fonte Saira e injetada a partir de kit/fontes/, sem
 depender do Google Fonts.
@@ -21,6 +22,7 @@ KIT = Path(__file__).resolve().parent
 LOGO = KIT / "logo-ligflow.png"
 LOGO_CALUTEC = KIT / "logo-calutec.png"
 LOGO_TRANSP = KIT / "logo-ligflow-transparente.png"
+LOGO_CLARO = KIT / "logo-ligflow-fundo-claro.png"
 LOGO_CALUTEC_TRANSP = KIT / "logo-calutec-transparente.png"
 FONTES = KIT / "fontes"
 CHROME_CANDIDATOS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"]
@@ -51,7 +53,7 @@ def main() -> None:
         page = browser.new_page(viewport={"width": 1080, "height": 1350})
         for html in paginas:
             fonte = html.read_text(encoding="utf-8")
-            marcadores = {"{{LOGO_CALUTEC_TRANSPARENTE}}": LOGO_CALUTEC_TRANSP, "{{LOGO_TRANSPARENTE}}": LOGO_TRANSP,
+            marcadores = {"{{LOGO_CLARO}}": LOGO_CLARO, "{{LOGO_CALUTEC_TRANSPARENTE}}": LOGO_CALUTEC_TRANSP, "{{LOGO_TRANSPARENTE}}": LOGO_TRANSP,
                           "{{LOGO_CALUTEC}}": LOGO_CALUTEC, "{{LOGO}}": LOGO}
             resto = fonte
             for m in marcadores:
