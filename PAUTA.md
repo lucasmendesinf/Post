@@ -59,3 +59,4 @@
 - [x] LigFlow: um dia de prospecção com o Radar de Leads (vídeo Reels + stories, 22/11)
 - [ ] Calutec: pedidos e delivery num só lugar
 - [x] LigFlow: para o supervisor, a equipe sob controle (relatório por consultor, até 10 simultâneas, lista de bloqueio, gravação e retornos) (vídeo Reels + stories, 29/11)
+- [x] LigFlow, segunda volta: como funciona em 4 passos (sobe a lista → até 10 de uma vez → atendeu chega pra você → ninguém atendeu, próximo lote) (vídeo Reels + stories, 06/12) — os vídeos LigFlow da pauta já tinham saído; ângulo novo do vídeo de referência, longe dos temas dos posts de 29/11 a 05/12
