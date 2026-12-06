@@ -1,0 +1,68 @@
+{
+  "tema": "ligflow",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "duracao": 3,
+      "linhas": ["Como o LigFlow", "funciona em"],
+      "destaque": "4 passos"
+    },
+    {
+      "tipo": "lista",
+      "duracao": 5.5,
+      "estilo": "vermelho",
+      "titulo": "1. Suba sua lista",
+      "etiqueta": "Seus leads no sistema",
+      "itens": [
+        {"nome": "Lead 01", "info": "telefone na lista", "status": [{"texto": "Na fila", "cor": "amarelo"}]},
+        {"nome": "Lead 02", "info": "telefone na lista", "status": [{"texto": "Na fila", "cor": "amarelo"}]},
+        {"nome": "Lead 03", "info": "telefone na lista", "status": [{"texto": "Na fila", "cor": "amarelo"}]},
+        {"nome": "Lead 04", "info": "telefone na lista", "status": [{"texto": "Na fila", "cor": "amarelo"}]}
+      ],
+      "nota": "Pronta para discar",
+      "nota_em": 3.2
+    },
+    {
+      "tipo": "grade",
+      "duracao": 6.5,
+      "ponto": true,
+      "titulo": "2. Até 10 de uma vez",
+      "itens": [
+        {"nome": "Lead 01", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 2.1}]},
+        {"nome": "Lead 02", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.7}]},
+        {"nome": "Lead 03", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Atendeu", "cor": "verde", "em": 2.8}]},
+        {"nome": "Lead 04", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Ocupado", "cor": "cinza", "em": 2.4}]},
+        {"nome": "Lead 05", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 06", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.0}]},
+        {"nome": "Lead 07", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 2.6}]},
+        {"nome": "Lead 08", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 09", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Ocupado", "cor": "cinza", "em": 1.5}]},
+        {"nome": "Lead 10", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]}
+      ],
+      "destaque": "3. Atendeu? Chega pra você",
+      "destaque_em": 3.4
+    },
+    {
+      "tipo": "lista",
+      "duracao": 6,
+      "ponto": true,
+      "titulo": "4. Ninguém atendeu?",
+      "subtitulo": "o sistema parte para o próximo lote",
+      "itens": [
+        {"nome": "Lote 01", "info": "ninguém atendeu", "barra": "cinza", "status": [{"texto": "Encerrado", "cor": "cinza", "em": 0}], "apagar_em": 2.2},
+        {"nome": "Lote 02", "info": "próximos números da lista", "barra": "vermelho", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}, {"texto": "Discando", "cor": "verde", "em": 2.6}]},
+        {"nome": "Lote 03", "info": "na sequência", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}]}
+      ],
+      "nota": "Sozinho, sem você parar",
+      "nota_em": 3.6
+    },
+    {
+      "tipo": "final",
+      "duracao": 4,
+      "linhas": ["Você sobe a lista.", "O LigFlow disca.", "Você conversa."],
+      "ultima_destaque": true,
+      "cta": "Chama no direct",
+      "assinatura": "@lig.flow"
+    }
+  ]
+}
