@@ -35,6 +35,7 @@
 - [x] Para o supervisor, ângulo novo: "Chega de achômetro." (balões "Liguei bastante / Acho que rendeu / Foi corrido" x ficha do relatório por consultor com chamadas, minutos e custos) (post único, 07/12) — "Pare de discar um por um" e "4 passos" ficaram para depois por estarem próximos do vídeo de 06/12 e do carrossel de 28/11; "Gravação" por estar próximo de 01/12
 - [x] Gravação e transcrição, ângulo novo: "Quinta? Ou foi sexta?" (memória que apaga ao longo do dia x ligações gravadas + transcrição com o combinado marcado + 3 usos: retorno certo, proposta fiel, abordagem melhor) (carrossel, 09/12) — "Pare de discar um por um" e "4 passos" ainda ficaram para depois por estarem próximos do vídeo de 06/12
 - [x] Dicas de abordagem, ângulo novo: "Troque a primeira frase." (em vez de "Tudo bem com você?" / "Posso tomar só um minutinho?" / "Vocês teriam interesse?" → quem é você, por que ligou, uma pergunta) (post único, 10/12) — "Pare de discar um por um" e "4 passos" ainda ficaram para depois por estarem próximos do vídeo de 06/12
+- [x] Checklist do consultor, ângulo novo: "Antes de decolar, confira." (cartão de embarque + 4 itens de pré-voo: combustível = lista/Radar, plano de voo = retornos no Google Agenda, espaço restrito = lista de bloqueio, painel = relatório de ontem + "Checklist ok. Pode decolar.") (carrossel, 11/12) — "Pare de discar um por um" e "4 passos" ainda ficaram para depois por estarem próximos do vídeo de 06/12
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
