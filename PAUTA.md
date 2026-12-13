@@ -65,3 +65,4 @@
 - [ ] Calutec: pedidos e delivery num só lugar
 - [x] LigFlow: para o supervisor, a equipe sob controle (relatório por consultor, até 10 simultâneas, lista de bloqueio, gravação e retornos) (vídeo Reels + stories, 29/11)
 - [x] LigFlow, segunda volta: como funciona em 4 passos (sobe a lista → até 10 de uma vez → atendeu chega pra você → ninguém atendeu, próximo lote) (vídeo Reels + stories, 06/12) — os vídeos LigFlow da pauta já tinham saído; ângulo novo do vídeo de referência, longe dos temas dos posts de 29/11 a 05/12
+- [x] LigFlow, segunda volta: caixa postal identificada ("Quantas caixas postais você ouviu hoje?" → no celular, uma por vez ouvindo gravação x no LigFlow, até 10 com caixa postal identificada e só quem atendeu chega) (vídeo Reels + stories, 13/12) — os vídeos LigFlow da pauta já tinham saído; caixa postal escolhida por estar fora dos últimos 7 temas (último post sobre o tema em 01/12)
