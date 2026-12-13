@@ -1,0 +1,63 @@
+{
+  "tema": "ligflow",
+  "fundo": "claro",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "duracao": 3,
+      "linhas": ["Quantas caixas", "postais você", "ouviu"],
+      "destaque": "hoje?"
+    },
+    {
+      "tipo": "lista",
+      "duracao": 5.5,
+      "titulo": "No celular",
+      "etiqueta": "Uma ligação por vez",
+      "itens": [
+        {"nome": "Lead 01", "info": "você espera chamar", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.0}]},
+        {"nome": "Lead 02", "info": "você espera chamar", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}, {"texto": "Chamando", "cor": "amarelo", "em": 1.2}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.2}]},
+        {"nome": "Lead 03", "info": "você espera chamar", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}, {"texto": "Chamando", "cor": "amarelo", "em": 2.4}, {"texto": "Caixa postal", "cor": "cinza", "em": 3.4}]},
+        {"nome": "Lead 04", "info": "ainda na fila", "status": [{"texto": "Na fila", "cor": "amarelo", "em": 0}]}
+      ],
+      "nota": "E você ouve cada gravação",
+      "nota_em": 3.8
+    },
+    {
+      "tipo": "grade",
+      "duracao": 6.5,
+      "ponto": true,
+      "titulo": "No LigFlow",
+      "itens": [
+        {"nome": "Lead 01", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.6}]},
+        {"nome": "Lead 02", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.1}]},
+        {"nome": "Lead 03", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 2.5}]},
+        {"nome": "Lead 04", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.9}]},
+        {"nome": "Lead 05", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 06", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Atendeu", "cor": "verde", "em": 2.8}]},
+        {"nome": "Lead 07", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.3}]},
+        {"nome": "Lead 08", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Ocupado", "cor": "cinza", "em": 1.7}]},
+        {"nome": "Lead 09", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.6}]},
+        {"nome": "Lead 10", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]}
+      ],
+      "destaque": "Caixa postal fica para trás",
+      "destaque_em": 3.4
+    },
+    {
+      "tipo": "comparativo",
+      "duracao": 6.5,
+      "titulo": "Caixa postal",
+      "esquerda": {"titulo": "Celular", "itens": ["Espera chamar", "Ouve a gravação", "Desliga e disca"]},
+      "direita": {"titulo": "LigFlow", "itens": ["Identifica sozinho", "Só quem atendeu", "Próximo lote"]},
+      "frase": "Você só fala com gente.",
+      "frase_em": 4.4
+    },
+    {
+      "tipo": "final",
+      "duracao": 4.5,
+      "linhas": ["Caixa postal?", "O LigFlow identifica.", "Você conversa."],
+      "ultima_destaque": true,
+      "cta": "Chama no direct",
+      "assinatura": "@lig.flow"
+    }
+  ]
+}
