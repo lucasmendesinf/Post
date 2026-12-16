@@ -18,13 +18,13 @@ as regras e a pauta mandam; este arquivo só descreve o passo a passo técnico.
 | Dom | Vídeo | Reel + Story (mesmo arquivo) | `kit/video/` |
 
 - **Tema:** o primeiro item sem `[x]` na seção do assunto em `PAUTA.md`, sem repetir os últimos 7 temas daquele assunto.
-- **Estilo (decidir primeiro):** escolher um estilo de "Estilos visuais" (`REGRAS.md`) que não apareça nos últimos 5 posts de segunda a sábado e registrá-lo no começo da coluna "Modelo" (ex.: "escuro · estilo 4-quadrinhos · ...").
+- **Estilo (decidir primeiro):** escolher um estilo de "Estilos visuais" (`REGRAS.md`) que não apareça nos últimos 5 posts de segunda a sábado e registrá-lo no começo da coluna "Modelo" (ex.: "preto · estilo 4-quadrinhos · ...").
 - **Layout (variação obrigatória):** ler a coluna "Modelo" do `HISTORICO.md`. Não usar o layout do post anterior
   do mesmo assunto nem nenhum dos últimos 3 daquele assunto. Preferir criar um layout novo (ver "Variação das artes"
   em `REGRAS.md`); se criar, salvar em `kit/modelos/<assunto>/<nome>.html` com textos de exemplo.
-- **Fundo da semana:** ver "Fundo da semana" em `REGRAS.md` (semana de 07/12/2026 branca; semanas inteiras desde 07/12/2026: par = branco,
-  ímpar = preto). Semana branca: inverter o estilo do dia para o fundo branco e usar
-  `{{LOGO_CLARO}}`; no vídeo, `"fundo": "claro"` no `roteiro.json`. Registrar a cor na coluna "Modelo" do `HISTORICO.md` (ex.: "claro · funil").
+- **Cor de fundo:** ver "Cor de fundo" em `REGRAS.md`. Escolher entre vermelho, amarelo, laranja, branco e preto uma que não esteja nos
+  3 posts anteriores (vídeo incluído) e registrar no começo da coluna "Modelo" (ex.: "amarelo · estilo 1-cartaz · ..."). No vídeo, branco
+  (`"fundo": "claro"` no `roteiro.json`) e preto se alternam a cada domingo.
 - **Horário:** `getBestTimeToPostByNetwork` (Metricool, instagram, marca 7780320, hoje) → maior valor entre 10h e 20h
   com pelo menos 2h de antecedência; se não houver, 19h.
 

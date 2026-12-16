@@ -23,26 +23,27 @@
 
 ## Visual (não mudar sem combinar)
 
-### Fundo da semana: branco e preto alternados (LigFlow)
+### Cor de fundo: uma diferente a cada post (LigFlow, desde 17/12/2026)
 
-- Uma semana as artes e o vídeo saem com **fundo branco**, na semana seguinte com **fundo preto**, e assim por diante.
-  A semana vai de segunda a domingo; o vídeo de domingo segue a cor da semana dele.
-- Referência: a semana de **07/12/2026 a 13/12/2026 é branca**. Para saber a cor de um dia: conte quantas semanas inteiras
-  se passaram desde segunda 07/12/2026 (dias ÷ 7, arredondando para baixo). Número **par = branco**, **ímpar = preto**.
-  Ex.: 14/12 a 20/12 preto, 21/12 a 27/12 branco.
-- **Semana branca:** fundo `#FFFFFF`, títulos em preto `#111111`, a mesma paleta de destaque (vermelho `#EE3124`, amarelo `#FFCF22`, laranja `#FF8A00`).
-  Cartões brancos com borda `#ECECEC` e sombra leve, painéis cinza-claro `#F5F5F5`, blocos grandes de cor (círculo vermelho cortado,
-  faixa vermelha lateral), traço amarelo inclinado sob o título, pílulas pretas/vermelhas no rodapé.
-  Logo para fundo claro: `{{LOGO_CLARO}}` (`kit/logo-ligflow-fundo-claro.png`, com o "LIG" escuro). Nunca usar `{{LOGO}}` nem
-  `{{LOGO_TRANSPARENTE}}` em fundo branco (o "LIG" some).
-  Exemplos aprovados: `kit/modelos/ligflow/claro/exemplo/`. Modelos claros novos vão em `kit/modelos/ligflow/claro/`.
-- **Semana preta:** fundo preto `#000000`, com o estilo do dia (ver "Estilos visuais").
-- A regra de variação de layout continua valendo nas duas cores.
+> Combinado com o Lucas em 16/12/2026. Substitui a alternância de semana branca e semana preta.
+
+- Cinco cores: **vermelho** `#EE3124`, **amarelo** `#FFCF22`, **laranja** `#FF8A00`, **branco** `#FFFFFF`, **preto** `#000000`.
+- **Não repetir a cor de nenhum dos 3 posts anteriores**, contando o vídeo de domingo (ele também aparece no feed). Entre as que sobram,
+  preferir a usada há mais tempo.
+- A cor vale para a arte inteira. No carrossel, a capa manda; as telas de dentro podem alternar com as outras cores da paleta.
+- O estilo `4-quadrinhos` usa várias cores nos quadros: conta como a cor da margem (preto, branco ou outra).
+- **Texto por cima:** preto em vermelho, amarelo, laranja e branco (`#111111` no branco); branco ou amarelo em preto.
+  Branco sobre vermelho ou laranja só em letra ou traço bem grande. Nunca branco sobre amarelo, nem vermelho sobre laranja.
+- **Logo:** em preto, `{{LOGO_TRANSPARENTE}}`; em branco, `{{LOGO_CLARO}}`; em vermelho, amarelo ou laranja, `{{LOGO_TRANSPARENTE}}`
+  dentro de uma pastilha preta de cantos arredondados (senão some).
+- **Vídeo de domingo:** o gerador só tem fundo branco e preto. Alternar com o vídeo anterior (13/12/2026 foi branco, então 20/12 é preto).
+  Se a cor do vídeo repetir a de sábado, tudo bem.
+- Anotar a cor no começo da coluna "Modelo" do `HISTORICO.md` (ex.: "amarelo · estilo 1-cartaz · ..."). Nas linhas antigas, "claro" = branco e "escuro" = preto.
 
 ### LigFlow (segunda a sábado)
 - Assinatura nas artes e vídeos: **@lig.flow**.
 - Estilo do dia: ver "Estilos visuais". Modelos clássicos (uso raro) de post único em `kit/modelos/ligflow/` (`painel`, `celular`, `manchete`, `notificacoes`) e carrossel em `kit/modelos/ligflow/carrossel/1.html` a `6.html`.
-- Fundo preto `#000000`, vermelho `#EE3124`, laranja `#FF8A00`, amarelo `#FFCF22`, cinza `#B7B7B7`, cartões `#1D1D1D` com borda `#343434`.
+- Paleta: vermelho `#EE3124`, laranja `#FF8A00`, amarelo `#FFCF22`, branco, preto; apoio cinza `#B7B7B7`, cartões sobre preto `#1D1D1D` com borda `#343434`.
 - Logo do LigFlow (`kit/logo-ligflow.png`).
 
 ### Calutec — sites e sistemas (quinta a sábado)
@@ -54,7 +55,7 @@
 ### Vídeo (domingo)
 - Gerador: `kit/video/` (cenas animadas no estilo do vídeo de referência de 31/10). 1080×1920, 30 fps, 20 a 35 segundos.
 - Tema `ligflow` (vermelho) enquanto a Calutec estiver pausada.
-- Na semana branca, o roteiro leva `"fundo": "claro"` (fundo branco, cartões claros e logo com "LIG" escuro). Na semana preta, sem esse campo.
+- Fundo branco: o roteiro leva `"fundo": "claro"` (cartões claros e logo com "LIG" escuro). Fundo preto: sem esse campo. Alterna a cada domingo.
 - Sempre termina com a cena final: logo + 2 ou 3 frases curtas + "Chama no direct" + @lig.flow.
 - **Música:** a faixa do vídeo de referência (`kit/video/musica.m4a`) vai embutida em todo vídeo gerado,
   então sai igual no Reels e nos stories. Nunca publicar vídeo sem áudio. Para trocar a música, substitua esse arquivo.
@@ -86,7 +87,7 @@ Cada post usa **um estilo** da lista. Exemplos prontos (HTML + PNG) em `kit/mode
 - **Proibido em todos os estilos novos** (é o que deixava tudo igual): título em Saira itálico caixa alta com a última linha em vermelho; logo no canto superior + pílula do outro lado; rodapé com fio, @lig.flow e "Chama no direct →"; objeto inclinado + título + lista.
 - O visual clássico (Saira, modelos de `kit/modelos/ligflow/` e `claro/`) sai no máximo **1 vez a cada 10 posts**. O último foi em 16/12/2026.
 - **Carrossel:** as 6 telas seguem o estilo do dia, com composições diferentes entre si. "Arraste" e numeração entram na linguagem do estilo.
-- **O que fica igual:** a cor de fundo da semana, a paleta, a logo (pequena, em qualquer posição) e a assinatura @lig.flow. Na semana branca, inverter o estilo para fundo branco com `{{LOGO_CLARO}}`.
+- **O que fica igual:** a paleta, a logo (pequena, em qualquer posição) e a assinatura @lig.flow. A cor de fundo muda a cada post (ver "Cor de fundo"); qualquer estilo pode sair em qualquer cor.
 - **Teste antes de publicar:** montar a capa do dia ao lado das capas dos últimos 5 posts e olhar. Se parecer da mesma série, refazer.
 
 ## Variação das artes (obrigatório)
