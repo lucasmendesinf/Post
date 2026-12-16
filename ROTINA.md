@@ -14,15 +14,16 @@ as regras e a pauta mandam; este arquivo só descreve o passo a passo técnico.
 
 | Dia | Assunto | Formato | Modelo |
 | --- | --- | --- | --- |
-| Seg a Sáb | LigFlow | oposto do último post único/carrossel de LigFlow no histórico | um modelo de `kit/modelos/ligflow/` ou `kit/modelos/ligflow/carrossel/` (ver variação) |
+| Seg a Sáb | LigFlow | oposto do último post único/carrossel de LigFlow no histórico | um estilo de `kit/modelos/ligflow/estilos/` (ver "Estilos visuais" em `REGRAS.md`) |
 | Dom | Vídeo | Reel + Story (mesmo arquivo) | `kit/video/` |
 
 - **Tema:** o primeiro item sem `[x]` na seção do assunto em `PAUTA.md`, sem repetir os últimos 7 temas daquele assunto.
+- **Estilo (decidir primeiro):** escolher um estilo de "Estilos visuais" (`REGRAS.md`) que não apareça nos últimos 5 posts de segunda a sábado e registrá-lo no começo da coluna "Modelo" (ex.: "escuro · estilo 4-quadrinhos · ...").
 - **Layout (variação obrigatória):** ler a coluna "Modelo" do `HISTORICO.md`. Não usar o layout do post anterior
   do mesmo assunto nem nenhum dos últimos 3 daquele assunto. Preferir criar um layout novo (ver "Variação das artes"
   em `REGRAS.md`); se criar, salvar em `kit/modelos/<assunto>/<nome>.html` com textos de exemplo.
 - **Fundo da semana:** ver "Fundo da semana" em `REGRAS.md` (semana de 07/12/2026 branca; semanas inteiras desde 07/12/2026: par = branco,
-  ímpar = preto). Semana branca: partir de `kit/modelos/ligflow/claro/` (ou adaptar um modelo escuro para o fundo branco) e usar
+  ímpar = preto). Semana branca: inverter o estilo do dia para o fundo branco e usar
   `{{LOGO_CLARO}}`; no vídeo, `"fundo": "claro"` no `roteiro.json`. Registrar a cor na coluna "Modelo" do `HISTORICO.md` (ex.: "claro · funil").
 - **Horário:** `getBestTimeToPostByNetwork` (Metricool, instagram, marca 7780320, hoje) → maior valor entre 10h e 20h
   com pelo menos 2h de antecedência; se não houver, 19h.
@@ -31,14 +32,15 @@ as regras e a pauta mandam; este arquivo só descreve o passo a passo técnico.
 
 1. Pasta: `ligflow/AAAA-MM-DD-<tema>/` para LigFlow, `calutec/AAAA-MM-DD-<tema>/` para Calutec.
 2. Copiar o(s) modelo(s) do dia:
-   - post único: o modelo escolhido (ou o layout novo) → `01.html`
-   - carrossel: `kit/modelos/ligflow/carrossel/1.html` … `6.html` → `01.html` … `06.html`, variando a capa e as telas
-     (tela 1 = capa com "Arraste para o lado"; tela 6 = recursos + CTA; telas 2–5 = conteúdo, numeradas "N / 6")
-3. Trocar os textos mantendo cores, fonte e os marcadores `{{LOGO}}` / `{{LOGO_TRANSPARENTE}}` / `{{LOGO_CALUTEC}}` /
+   - post único: composição nova no estilo do dia → `01.html`
+   - carrossel: `01.html` … `06.html`, todas no estilo do dia, com composições diferentes entre si
+     (tela 1 = capa com convite para arrastar; tela 6 = recursos + CTA; telas 2–5 = conteúdo, numeradas "N / 6")
+3. Escrever os textos mantendo a paleta, a fonte do estilo e os marcadores `{{LOGO}}` / `{{LOGO_TRANSPARENTE}}` / `{{LOGO_CALUTEC}}` /
    `{{LOGO_CALUTEC_TRANSPARENTE}}`. A estrutura pode mudar para variar o feed. No modelo Calutec, o painel do meio pode virar uma janela
    de navegador (temas de site) ou continuar como painel de sistema. Respeitar o que `REGRAS.md` permite dizer.
 4. Rodar `python3 kit/render.py <pasta>` e **olhar cada PNG** gerado: texto cortado, sobreposição,
    texto saindo da arte ou fonte errada → ajustar o HTML e renderizar de novo.
+5. Montar a capa ao lado das capas dos últimos 5 posts e **olhar**: se parecer da mesma série, trocar o estilo ou a composição.
 
 ## 3b. Criar o vídeo (domingo)
 

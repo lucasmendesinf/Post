@@ -25,6 +25,18 @@ LOGO_TRANSP = KIT / "logo-ligflow-transparente.png"
 LOGO_CLARO = KIT / "logo-ligflow-fundo-claro.png"
 LOGO_CALUTEC_TRANSP = KIT / "logo-calutec-transparente.png"
 FONTES = KIT / "fontes"
+# Fontes dos estilos visuais (kit/modelos/ligflow/estilos/). Saira segue nos modelos classicos.
+EXTRAS = [
+    ("Anton", 400, "normal", "anton-latin-400-normal.woff2"),
+    ("Inter", 400, "normal", "inter-latin-400-normal.woff2"),
+    ("Inter", 600, "normal", "inter-latin-600-normal.woff2"),
+    ("Inter", 800, "normal", "inter-latin-800-normal.woff2"),
+    ("DM Serif Display", 400, "normal", "dm-serif-display-latin-400-normal.woff2"),
+    ("DM Serif Display", 400, "italic", "dm-serif-display-latin-400-italic.woff2"),
+    ("Bangers", 400, "normal", "bangers-latin-400-normal.woff2"),
+    ("Press Start 2P", 400, "normal", "press-start-2p-latin-400-normal.woff2"),
+    ("Caveat Brush", 400, "normal", "caveat-brush-latin-400-normal.woff2"),
+]
 CHROME_CANDIDATOS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"]
 
 
@@ -35,7 +47,22 @@ def font_css() -> str:
             f = FONTES / f"saira-latin-{peso}-{estilo}.woff2"
             css += (f"@font-face{{font-family:Saira;font-weight:{peso};font-style:{estilo};"
                     f"src:url('file://{f}') format('woff2')}}\n")
+    for familia, peso, estilo, arq in EXTRAS:
+        css += (f"@font-face{{font-family:'{familia}';font-weight:{peso};font-style:{estilo};"
+                f"src:url('file://{FONTES / arq}') format('woff2')}}\n")
     return css
+
+
+def fontes_com_problema(page) -> list:
+    """Carrega todas as fontes do kit e devolve as que falharam."""
+    return page.evaluate("""async () => {
+        const ruins = [];
+        for (const f of document.fonts) {
+            try { await f.load(); } catch (e) { ruins.push(f.family); }
+        }
+        await document.fonts.ready;
+        return ruins;
+    }""")
 
 
 def main() -> None:
@@ -66,10 +93,10 @@ def main() -> None:
             tmp = html.with_suffix(".render.tmp.html")
             tmp.write_text(fonte, encoding="utf-8")
             page.goto(f"file://{tmp}")
-            page.evaluate("document.fonts.ready")
+            ruins = fontes_com_problema(page)
+            if ruins:
+                sys.exit(f"{html.name}: fonte nao carregou: {', '.join(ruins)}")
             page.wait_for_timeout(300)
-            if not page.evaluate("document.fonts.check('italic 900 40px Saira')"):
-                sys.exit(f"{html.name}: fonte Saira nao carregou")
             png = html.with_suffix(".png")
             page.screenshot(path=str(png), clip={"x": 0, "y": 0, "width": 1080, "height": 1350})
             tmp.unlink()

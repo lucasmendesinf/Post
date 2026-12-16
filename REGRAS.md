@@ -36,12 +36,12 @@
   Logo para fundo claro: `{{LOGO_CLARO}}` (`kit/logo-ligflow-fundo-claro.png`, com o "LIG" escuro). Nunca usar `{{LOGO}}` nem
   `{{LOGO_TRANSPARENTE}}` em fundo branco (o "LIG" some).
   Exemplos aprovados: `kit/modelos/ligflow/claro/exemplo/`. Modelos claros novos vão em `kit/modelos/ligflow/claro/`.
-- **Semana preta:** o visual de sempre (abaixo), com os modelos de `kit/modelos/ligflow/` e `kit/modelos/ligflow/carrossel/`.
+- **Semana preta:** fundo preto `#000000`, com o estilo do dia (ver "Estilos visuais").
 - A regra de variação de layout continua valendo nas duas cores.
 
 ### LigFlow (segunda a sábado)
 - Assinatura nas artes e vídeos: **@lig.flow**.
-- Modelos de post único em `kit/modelos/ligflow/` (`painel`, `celular`, `manchete`, `notificacoes`) e carrossel em `kit/modelos/ligflow/carrossel/1.html` a `6.html`.
+- Estilo do dia: ver "Estilos visuais". Modelos clássicos (uso raro) de post único em `kit/modelos/ligflow/` (`painel`, `celular`, `manchete`, `notificacoes`) e carrossel em `kit/modelos/ligflow/carrossel/1.html` a `6.html`.
 - Fundo preto `#000000`, vermelho `#EE3124`, laranja `#FF8A00`, amarelo `#FFCF22`, cinza `#B7B7B7`, cartões `#1D1D1D` com borda `#343434`.
 - Logo do LigFlow (`kit/logo-ligflow.png`).
 
@@ -60,16 +60,41 @@
   então sai igual no Reels e nos stories. Nunca publicar vídeo sem áudio. Para trocar a música, substitua esse arquivo.
 
 ### Para todos
-- Fonte Saira (títulos em itálico 900, caixa alta). Tamanho dos posts 1080×1350 (4:5).
+- Fonte: a do estilo do dia (ver "Estilos visuais"). Saira só no visual clássico, na Calutec e no vídeo. Tamanho dos posts 1080×1350 (4:5).
 - Sem emoji nas artes. Sem fotos de pessoas.
 - Pode trocar textos, número de itens e cores de destaque dentro da paleta do assunto.
+
+## Estilos visuais (obrigatório no LigFlow, desde 16/12/2026)
+
+> Pedido do Lucas em 16/12/2026: os criativos estavam muito parecidos; cada post precisa sair **totalmente diferente** do outro.
+> Trocar só o desenho não basta. Esta seção vale mais do que qualquer outra regra de visual que a contradiga.
+
+Cada post usa **um estilo** da lista. Exemplos prontos (HTML + PNG) em `kit/modelos/ligflow/estilos/`:
+
+| Estilo | Como é | Fonte |
+| --- | --- | --- |
+| `1-cartaz` | uma palavra gigante ocupando a arte, sem ilustração | Anton |
+| `2-conversa` | tela de conversa com balões, sem título; sempre com "conversa ilustrativa" | Inter |
+| `3-editorial` | página de revista: frase longa em minúsculas, muito espaço vazio, fios finos | DM Serif Display |
+| `4-quadrinhos` | tirinha em quadros coloridos, retícula, onomatopeia, celular com expressão | Bangers |
+| `5-fliperama` | tela de jogo antigo em pixel (texto sem acento: a fonte não desenha bem maiúscula acentuada) | Press Start 2P |
+| `6-rabisco` | desenho à mão, como num guardanapo, com setas | Caveat Brush |
+
+- **Não repetir o estilo de nenhum dos últimos 5 posts** (posts de segunda a sábado, coluna "Modelo" do `HISTORICO.md`). Na prática, um estilo por dia da semana, variando a ordem a cada semana.
+- Ao voltar a um estilo, mudar a composição: os arquivos são referência de linguagem, não molde para trocar o texto.
+- Pode criar estilo novo (colagem, infográfico, tela de sistema, jornal, etiqueta...), desde que não lembre nenhum dos outros. Salvar na mesma pasta e incluir na tabela.
+- **Proibido em todos os estilos novos** (é o que deixava tudo igual): título em Saira itálico caixa alta com a última linha em vermelho; logo no canto superior + pílula do outro lado; rodapé com fio, @lig.flow e "Chama no direct →"; objeto inclinado + título + lista.
+- O visual clássico (Saira, modelos de `kit/modelos/ligflow/` e `claro/`) sai no máximo **1 vez a cada 10 posts**. O último foi em 16/12/2026.
+- **Carrossel:** as 6 telas seguem o estilo do dia, com composições diferentes entre si. "Arraste" e numeração entram na linguagem do estilo.
+- **O que fica igual:** a cor de fundo da semana, a paleta, a logo (pequena, em qualquer posição) e a assinatura @lig.flow. Na semana branca, inverter o estilo para fundo branco com `{{LOGO_CLARO}}`.
+- **Teste antes de publicar:** montar a capa do dia ao lado das capas dos últimos 5 posts e olhar. Se parecer da mesma série, refazer.
 
 ## Variação das artes (obrigatório)
 
 O feed não pode parecer a mesma imagem repetida.
 
 - **Nunca** usar o mesmo modelo/layout do post anterior do mesmo assunto, nem repetir um layout usado nos **últimos 3 posts** daquele assunto (ver coluna "Modelo" do `HISTORICO.md`).
-- Sempre que possível, **criar um layout novo** (composição diferente: posição do título, ilustração, fundo, disposição dos elementos), mantendo a paleta, a fonte Saira e a logo do assunto. Layout novo que ficar bom é salvo em `kit/modelos/<ligflow|calutec>/<nome>.html` para entrar no rodízio.
+- Sempre que possível, **criar um layout novo** (composição diferente: posição do título, ilustração, fundo, disposição dos elementos), mantendo a paleta e a logo do assunto. Layout novo que ficar bom é salvo em `kit/modelos/<ligflow|calutec>/<nome>.html` para entrar no rodízio.
 - Ideias de composição para variar: celular/tela do sistema, manchete tipográfica com faixa diagonal, notificações empilhadas, lista numerada grande, comparativo lado a lado, pergunta gigante centralizada, número/ícone gigante, janela de navegador, fundo invertido (claro/escuro dentro da paleta).
 - **Carrossel:** a capa também varia (não repetir a capa centralizada com logo + selo + título); as telas de dentro podem usar layouts diferentes entre si.
 - Olhar também os 3 posts anteriores do **outro** assunto: o post do dia não pode parecer igual ao que está do lado no feed.
