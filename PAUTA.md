@@ -42,6 +42,10 @@
 - [x] Do Radar à venda, ângulo novo: "Seu lead saiu para entrega." (rastreio de encomenda: etiqueta do Radar por segmento/cidade/bairro → até 10 rotas ao mesmo tempo → carimbo "Entregue" só para quem atendeu → pós-entrega com retorno, reunião no Google Agenda e gravação → "A venda é com você.") (carrossel, 16/12) — "4 passos" ficou para depois por estar próximo do post de 15/12 e do vídeo de 06/12; é o único que ainda não saiu em post na segunda volta
 - [x] Como funciona em 4 passos, ângulo novo: "Em preto, é com você. Em branco, é com o LigFlow." (4 verbos gigantes: sobe e fala = consultor; disca e segue = LigFlow) (post único, 17/12) — era o último que faltava: segunda volta completa, o próximo post recomeça do topo da lista com ângulos novos
 
+### Terceira volta (ângulos novos, sem repetir texto)
+
+- [x] O dia do consultor, ângulo novo: "O dia do consultor, em quadrinhos." (tirinha: 9h a lista e um por um → três caixas postais seguidas → entra o LigFlow com até 10 chamadas e caixa postal identificada → "Alô!" só de quem atendeu + reunião no Google Agenda e gravação → próximo lote sozinho + poderes do LigFlow) (carrossel, 18/12) — "Celular x LigFlow" e "Pare de discar um por um" ficaram para depois por estarem próximos do post de 15/12; "Radar de Leads" por estar próximo do carrossel de 16/12; "Caixa postal" por ser o vídeo de 13/12
+
 ## Calutec — sites e sistemas (quinta a sábado)
 
 - [x] Sua empresa ainda roda em planilha? (sistema de gestão) (post único, 05/11)
