@@ -45,6 +45,7 @@
 ### Terceira volta (ângulos novos, sem repetir texto)
 
 - [x] O dia do consultor, ângulo novo: "O dia do consultor, em quadrinhos." (tirinha: 9h a lista e um por um → três caixas postais seguidas → entra o LigFlow com até 10 chamadas e caixa postal identificada → "Alô!" só de quem atendeu + reunião no Google Agenda e gravação → próximo lote sozinho + poderes do LigFlow) (carrossel, 18/12) — "Celular x LigFlow" e "Pare de discar um por um" ficaram para depois por estarem próximos do post de 15/12; "Radar de Leads" por estar próximo do carrossel de 16/12; "Caixa postal" por ser o vídeo de 13/12
+- [x] Gravação e transcrição, ângulo novo: "ele disse terça, às dez. você não precisa lembrar: ficou escrito." (página de revista com aspas gigantes + trecho ilustrativo de transcrição 00:41/00:44 + gravada e transcrita, releia o combinado antes do retorno) (post único, 19/12) — "Celular x LigFlow" e "Pare de discar um por um" ficaram para depois por estarem próximos do post de 15/12; "Radar de Leads" por estar próximo do carrossel de 16/12; "Caixa postal" por ser o vídeo de 13/12; "4 passos" por ser o post de 17/12
 
 ## Calutec — sites e sistemas (quinta a sábado)
 
