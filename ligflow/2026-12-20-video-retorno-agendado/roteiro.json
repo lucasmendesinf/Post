@@ -1,0 +1,67 @@
+{
+  "tema": "ligflow",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "duracao": 3.2,
+      "linhas": ["\"Me liga semana", "que vem.\"", "E você"],
+      "destaque": "ligou?"
+    },
+    {
+      "tipo": "lista",
+      "duracao": 5.5,
+      "titulo": "Sem agenda",
+      "etiqueta": "Anotado em qualquer lugar",
+      "itens": [
+        {"nome": "Lead 03", "info": "anotado no caderno", "status": [{"texto": "Pendente", "cor": "amarelo", "em": 0}, {"texto": "Esquecido", "cor": "cinza", "em": 1.4}]},
+        {"nome": "Lead 07", "info": "anotado no papel", "status": [{"texto": "Pendente", "cor": "amarelo", "em": 0}, {"texto": "Esquecido", "cor": "cinza", "em": 2.2}]},
+        {"nome": "Lead 12", "info": "anotado na memória", "status": [{"texto": "Pendente", "cor": "amarelo", "em": 0}, {"texto": "Esquecido", "cor": "cinza", "em": 3.0}]}
+      ],
+      "nota": "E a semana que vem passou",
+      "nota_em": 3.6
+    },
+    {
+      "tipo": "lista",
+      "duracao": 5.5,
+      "estilo": "vermelho",
+      "titulo": "No LigFlow",
+      "subtitulo": "cada retorno tem dia e hora",
+      "itens": [
+        {"nome": "Lead 03", "info": "terça, 10h", "barra": "amarelo", "status": [{"texto": "Agendado", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 07", "info": "quarta, 15h", "barra": "amarelo", "status": [{"texto": "Agendado", "cor": "amarelo", "em": 0}]},
+        {"nome": "Lead 12", "info": "quinta, 9h", "barra": "roxo", "status": [{"texto": "Agendado", "cor": "amarelo", "em": 0}, {"texto": "Retornado", "cor": "roxo", "em": 2.6}]}
+      ],
+      "nota": "Nenhum fica para trás",
+      "nota_em": 3.2
+    },
+    {
+      "tipo": "agenda",
+      "duracao": 5,
+      "titulo": "Direto no seu calendário",
+      "dia_semana": "TER",
+      "dia": "22",
+      "evento": "Retorno agendado · 10h",
+      "detalhe": "Google Agenda",
+      "confirmacao": "Sincronizado com seu calendário",
+      "gravacao": "Gravação da última ligação",
+      "nota": "Releia o combinado antes de ligar"
+    },
+    {
+      "tipo": "comparativo",
+      "duracao": 6,
+      "titulo": "Semana que vem",
+      "esquerda": {"titulo": "Na memória", "itens": ["Anota em qualquer lugar", "Esquece o dia", "O lead esfria"]},
+      "direita": {"titulo": "No LigFlow", "itens": ["Retorno agendado", "Google Agenda", "Liga na hora certa"]},
+      "frase": "A semana que vem chegou.",
+      "frase_em": 4.0
+    },
+    {
+      "tipo": "final",
+      "duracao": 4.5,
+      "linhas": ["Semana que vem?", "Fica agendado.", "Você retorna."],
+      "ultima_destaque": true,
+      "cta": "Chama no direct",
+      "assinatura": "@lig.flow"
+    }
+  ]
+}
