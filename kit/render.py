@@ -36,6 +36,9 @@ EXTRAS = [
     ("Bangers", 400, "normal", "bangers-latin-400-normal.woff2"),
     ("Press Start 2P", 400, "normal", "press-start-2p-latin-400-normal.woff2"),
     ("Caveat Brush", 400, "normal", "caveat-brush-latin-400-normal.woff2"),
+    ("Overpass", 400, "normal", "overpass-latin-400-normal.woff2"),
+    ("Overpass", 700, "normal", "overpass-latin-700-normal.woff2"),
+    ("Overpass", 900, "normal", "overpass-latin-900-normal.woff2"),
 ]
 CHROME_CANDIDATOS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"]
 

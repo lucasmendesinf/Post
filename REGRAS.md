@@ -80,6 +80,7 @@ Cada post usa **um estilo** da lista. Exemplos prontos (HTML + PNG) em `kit/mode
 | `4-quadrinhos` | tirinha em quadros coloridos, retícula, onomatopeia, celular com expressão | Bangers |
 | `5-fliperama` | tela de jogo antigo em pixel (texto sem acento: a fonte não desenha bem maiúscula acentuada) | Press Start 2P |
 | `6-rabisco` | desenho à mão, como num guardanapo, com setas | Caveat Brush |
+| `7-placa` | sinalização de trânsito: placas de proibição, advertência em losango, painéis de orientação com setas, marco "KM N/6" | Overpass |
 
 - **Não repetir o estilo de nenhum dos últimos 5 posts** (posts de segunda a sábado, coluna "Modelo" do `HISTORICO.md`). Na prática, um estilo por dia da semana, variando a ordem a cada semana.
 - Ao voltar a um estilo, mudar a composição: os arquivos são referência de linguagem, não molde para trocar o texto.
