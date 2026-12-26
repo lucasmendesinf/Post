@@ -39,6 +39,9 @@ EXTRAS = [
     ("Overpass", 400, "normal", "overpass-latin-400-normal.woff2"),
     ("Overpass", 700, "normal", "overpass-latin-700-normal.woff2"),
     ("Overpass", 900, "normal", "overpass-latin-900-normal.woff2"),
+    ("JetBrains Mono", 400, "normal", "jetbrains-mono-latin-400-normal.woff2"),
+    ("JetBrains Mono", 700, "normal", "jetbrains-mono-latin-700-normal.woff2"),
+    ("JetBrains Mono", 800, "normal", "jetbrains-mono-latin-800-normal.woff2"),
 ]
 CHROME_CANDIDATOS = ["/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser"]
 
