@@ -1,0 +1,74 @@
+{
+  "tema": "ligflow",
+  "fundo": "claro",
+  "cenas": [
+    {
+      "tipo": "gancho",
+      "duracao": 3.2,
+      "linhas": ["Sua manhã foi", "para onde?"],
+      "destaque": "Tempo é venda."
+    },
+    {
+      "tipo": "lista",
+      "duracao": 5.5,
+      "titulo": "Manhã no celular",
+      "etiqueta": "Um lead por vez",
+      "itens": [
+        {"nome": "Lead 01", "info": "discando", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 1.3}]},
+        {"nome": "Lead 02", "info": "esperando chamar", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.1}]},
+        {"nome": "Lead 03", "info": "ouvindo gravação", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.9}]}
+      ],
+      "nota": "Muito tempo. Nenhuma conversa.",
+      "nota_em": 3.5
+    },
+    {
+      "tipo": "numero",
+      "duracao": 3.5,
+      "antes": "No LigFlow, até",
+      "de": 1,
+      "ate": 10,
+      "contagem": 1.6,
+      "legenda": "chamadas ao mesmo tempo"
+    },
+    {
+      "tipo": "grade",
+      "duracao": 6.5,
+      "ponto": true,
+      "titulo": "O LigFlow faz a espera",
+      "itens": [
+        {"nome": "Linha 1", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.9}]},
+        {"nome": "Linha 2", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 2.4}]},
+        {"nome": "Linha 3", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Atendeu", "cor": "verde", "em": 2.8}]},
+        {"nome": "Linha 4", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 1.6}]},
+        {"nome": "Linha 5", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]},
+        {"nome": "Linha 6", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Ocupado", "cor": "cinza", "em": 2.2}]},
+        {"nome": "Linha 7", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.6}]},
+        {"nome": "Linha 8", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}]},
+        {"nome": "Linha 9", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Não atende", "cor": "cinza", "em": 1.8}]},
+        {"nome": "Linha 10", "status": [{"texto": "Chamando", "cor": "amarelo", "em": 0}, {"texto": "Caixa postal", "cor": "cinza", "em": 2.3}]}
+      ],
+      "destaque": "Você faz a conversa",
+      "destaque_em": 3.6
+    },
+    {
+      "tipo": "agenda",
+      "duracao": 5,
+      "titulo": "O tempo que sobra vira venda",
+      "dia_semana": "SEG",
+      "dia": "28",
+      "evento": "Reunião com Lead 03 · 15h",
+      "detalhe": "Google Agenda",
+      "confirmacao": "Reunião agendada",
+      "gravacao": "Ligação gravada e transcrita",
+      "nota": "Do alô à reunião, no mesmo dia"
+    },
+    {
+      "tipo": "final",
+      "duracao": 4.5,
+      "linhas": ["Menos espera.", "Mais conversa.", "Tempo é venda."],
+      "ultima_destaque": true,
+      "cta": "Chama no direct",
+      "assinatura": "@lig.flow"
+    }
+  ]
+}
