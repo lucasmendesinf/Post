@@ -1,0 +1,84 @@
+<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><style>body{margin:0;background:#000}*{box-sizing:border-box}
+.f{width:1080px;height:1350px;position:relative;overflow:hidden;background:#000}.a{position:absolute}
+.scan{left:0;top:0;width:1080px;height:1350px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 6px);pointer-events:none}
+</style></head><body><div class="f">
+<svg id="s" class="a" style="left:0;top:0;font-family:'Press Start 2P'" shape-rendering="crispEdges" width="1080" height="1350">
+  <!-- topo -->
+  <text x="60" y="96" font-size="26" fill="#EE3124">NOVO JOGO</text>
+  <text x="1020" y="96" font-size="26" fill="#FFCF22" text-anchor="end">2027</text>
+  <g id="tracos"></g>
+  <!-- titulo -->
+  <text x="540" y="290" font-size="112" fill="#F7F7F7" text-anchor="middle">SOLO OU</text>
+  <text x="547" y="437" font-size="112" fill="#EE3124" text-anchor="middle">EQUIPE?</text>
+  <text x="540" y="430" font-size="112" fill="#FFCF22" text-anchor="middle">EQUIPE?</text>
+
+  <!-- caixa 1 -->
+  <path d="M72 500h936v12h12v236h-12v12h-936v-12h-12v-236h12z" fill="#EE3124"/>
+  <rect x="72" y="512" width="936" height="236" fill="#000"/>
+  <rect x="84" y="524" width="912" height="212" fill="#111"/>
+  <g id="cursor"></g>
+  <g id="spr1"></g>
+  <text x="300" y="580" font-size="34" fill="#FFCF22">1 JOGADOR</text>
+  <text x="300" y="622" font-size="20" fill="#F7F7F7">CONSULTOR SOLO</text>
+  <text x="300" y="668" font-size="18" fill="#B7B7B7">+ RADAR DE LEADS</text>
+  <text x="300" y="698" font-size="18" fill="#B7B7B7">+ ATE 10 CHAMADAS AO MESMO TEMPO</text>
+  <text x="300" y="728" font-size="18" fill="#B7B7B7">+ RETORNOS NO GOOGLE AGENDA</text>
+
+  <!-- caixa 2 -->
+  <path d="M72 800h936v12h12v236h-12v12h-936v-12h-12v-236h12z" fill="#F7F7F7"/>
+  <rect x="72" y="812" width="936" height="236" fill="#000"/>
+  <rect x="84" y="824" width="912" height="212" fill="#111"/>
+  <g id="spr2"></g>
+  <text x="112" y="880" font-size="34" fill="#FF8A00">MULTIJOGADOR</text>
+  <text x="112" y="922" font-size="20" fill="#F7F7F7">ESCRITORIO COM EQUIPE</text>
+  <text x="112" y="968" font-size="18" fill="#B7B7B7">+ RELATORIO POR CONSULTOR</text>
+  <text x="112" y="998" font-size="18" fill="#B7B7B7">+ CHAMADAS, MINUTOS, CUSTOS</text>
+  <text x="112" y="1028" font-size="18" fill="#B7B7B7">+ LISTA DE BLOQUEIO</text>
+
+  <!-- etiquetas -->
+  <rect x="806" y="486" width="190" height="30" fill="#FFCF22"/>
+  <text x="901" y="510" font-size="16" fill="#111" text-anchor="middle">LIBERADO</text>
+  <rect x="84" y="786" width="190" height="30" fill="#FFCF22"/>
+  <text x="179" y="810" font-size="16" fill="#111" text-anchor="middle">LIBERADO</text>
+
+  <!-- fecho -->
+  <text x="540" y="1124" font-size="24" fill="#F7F7F7" text-anchor="middle">UM SISTEMA. OS DOIS MODOS.</text>
+  <text x="540" y="1178" font-size="22" fill="#FFCF22" text-anchor="middle">APERTE START: CHAMA NO DIRECT</text>
+
+  <!-- rodape -->
+  <text x="60" y="1300" font-size="16" fill="#7A7A7A">CREDITO 01</text>
+  <text x="1020" y="1300" font-size="16" fill="#F7F7F7" text-anchor="end">@LIG.FLOW</text>
+</svg>
+<img class="a" src="{{LOGO_TRANSPARENTE}}" style="left:487px;top:1226px;width:106px">
+<div class="a scan"></div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg';
+function px(g,x,y,w,h,c){const r=document.createElementNS(NS,'rect');r.setAttribute('x',x);r.setAttribute('y',y);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('fill',c);g.appendChild(r);}
+function sprite(id,x0,y0,p,rows,pal){const g=document.getElementById(id);rows.forEach((row,j)=>{[...row].forEach((ch,i)=>{if(pal[ch])px(g,x0+i*p,y0+j*p,p,p,pal[ch]);});});}
+const pessoa=[
+ '....hhhh....',
+ '..hhhhhhhh..',
+ '.hh.ssss.hh.',
+ '.h.ssssss.h.',
+ 'gg.sKssKs.gg',
+ 'gg.ssssss.gg',
+ 'gg.KssssK.gg',
+ '...sKKKKsm..',
+ '..cccccccm..',
+ '.cccccccccc.',
+ '.cc.cccc.cc.',
+ '.cc.cccc.cc.'];
+sprite('spr1',112,550,14,pessoa,{h:'#EE3124',s:'#FFCF22',K:'#111111',g:'#7A7A7A',m:'#7A7A7A',c:'#EE3124'});
+// equipe: 3 pessoas
+const cores=['#FF8A00','#F7F7F7','#EE3124'];
+cores.forEach((c,k)=>sprite('spr2',648+k*112,882,8,pessoa,{h:'#EE3124',s:'#FFCF22',K:'#111111',g:'#7A7A7A',m:'#7A7A7A',c:c}));
+// chao da equipe
+px(document.getElementById('spr2'),640,986,340,8,'#343434');
+// cursor (seta em pixel)
+const seta=['x...','xx..','xxx.','xxxx','xxx.','xx..','x...'];
+sprite('cursor',24,606,7,seta,{x:'#FFCF22'});
+// tracos do topo
+const t=document.getElementById('tracos');for(let x=60;x<1020;x+=24)px(t,x,124,12,6,'#343434');
+</script>
+</body></html>
